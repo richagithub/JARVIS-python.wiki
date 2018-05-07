@@ -13,4 +13,11 @@ youtube-dl --help
 Goto directory where you have to save:
 ```
 youtube-dl -u user@gmail.com -p password course https://www.udemy.com/the-complete-angular-master-class/learn/v4/
+```   
+
+OR use index numbers to download all videos:
+```
+D:\UDEMY_NG>youtube-dl -u multipremp@gmail.com -p Ayranika@2017 -o "%(playlist_i
+ndex)s-%(title)s.%(ext)s"  https://www.udemy.com/the-complete-angular-master-cla
+ss/learn/v4/
 ```
